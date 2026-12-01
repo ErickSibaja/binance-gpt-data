@@ -3,6 +3,12 @@ name: Binance GPT - datos diarios
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/market-data.yml
+      - collector.py
   schedule:
     - cron: '*/5 * * * *'
 
