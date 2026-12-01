@@ -3,18 +3,22 @@ name: Binance GPT - auditoria
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 * * * *'
+  workflow_run:
+    workflows:
+      - Binance GPT - datos diarios
+    types:
+      - completed
 
 permissions:
   contents: write
 
 concurrency:
-  group: binance-gpt-independent-audit
+  group: binance-gpt-publication-pipeline
   cancel-in-progress: false
 
 jobs:
   audit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
 
     steps:
