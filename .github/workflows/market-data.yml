@@ -3,6 +3,8 @@ name: Binance GPT - datos diarios
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
 
 permissions:
   contents: write
@@ -11,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: binance-gpt-publication-pipeline
   cancel-in-progress: false
 
 jobs:
