@@ -3,12 +3,12 @@
   "verification_status": "CERTIFIED_CURRENT",
   "historical_audit_status": "PASS",
   "current_snapshot_certified": true,
-  "verified_at_utc": "2026-12-16T14:12:55.748Z",
-  "verified_branch_commit": "3fb228f32acec5a1d792ff9bce446024ff242f46",
-  "latest_generated_at_utc": "2026-12-16T14:12:07.792000Z",
-  "audited_generated_at_utc": "2026-12-16T14:12:07.792000Z",
-  "latest_age_seconds": 48,
-  "audited_age_seconds": 48,
+  "verified_at_utc": "2026-12-16T22:14:51.561Z",
+  "verified_branch_commit": "f1cf74db83c2c771afc8362a25d1f5f1a8a7b38c",
+  "latest_generated_at_utc": "2026-12-16T22:14:07.041000Z",
+  "audited_generated_at_utc": "2026-12-16T22:14:07.041000Z",
+  "latest_age_seconds": 44.5,
+  "audited_age_seconds": 44.5,
   "latest_freshness_at_verification": "CURRENT",
   "checks": {
     "schemas_ok": true,
@@ -23,10 +23,10 @@
     "audit_timestamp_valid": true
   },
   "hashes": {
-    "latest_sha256": "210c42f3b7eefc074bd3825c64a2a9f1fe9b5386e2c8c60bbe4887753df67ace",
-    "audited_sha256": "210c42f3b7eefc074bd3825c64a2a9f1fe9b5386e2c8c60bbe4887753df67ace",
-    "certificate_snapshot_sha256": "210c42f3b7eefc074bd3825c64a2a9f1fe9b5386e2c8c60bbe4887753df67ace",
-    "certificate_file_sha256": "eab9e6ac904121f48c3daf54de28b47452910ca04464be4e95aa83499e78382c"
+    "latest_sha256": "59a3f4f38f03b5960f0d47e5e924fec12e499724222468d919a620f8b7263d11",
+    "audited_sha256": "59a3f4f38f03b5960f0d47e5e924fec12e499724222468d919a620f8b7263d11",
+    "certificate_snapshot_sha256": "59a3f4f38f03b5960f0d47e5e924fec12e499724222468d919a620f8b7263d11",
+    "certificate_file_sha256": "52f23467b909a788a317f550dd84c7db2ac5913603726a5420d8c01fa481cbdd"
   },
   "note": "Estado observado en verified_at_utc. No constituye certificacion permanente. Para usar datos actuales se requiere una verificacion nueva de hashes, integridad y frescura."
 }
