@@ -1,32 +1,32 @@
 {
   "schema": "binance-gpt-verification-v3",
-  "verification_status": "CERTIFIED_CURRENT",
-  "historical_audit_status": "PASS",
-  "current_snapshot_certified": true,
-  "verified_at_utc": "2026-12-21T17:48:25.226Z",
-  "verified_branch_commit": "7481dd978fc18f0410e546ebd7cb31def877ec81",
-  "latest_generated_at_utc": "2026-12-21T17:47:34.207000Z",
-  "audited_generated_at_utc": "2026-12-21T17:47:34.207000Z",
-  "latest_age_seconds": 51,
-  "audited_age_seconds": 51,
+  "verification_status": "INVALID_CERTIFICATE",
+  "historical_audit_status": "FAIL",
+  "current_snapshot_certified": false,
+  "verified_at_utc": "2026-12-21T23:51:12.597Z",
+  "verified_branch_commit": "896dd8ee4fb75c31fc068abea78796e4e5adc419",
+  "latest_generated_at_utc": "2026-12-21T23:50:24.795000Z",
+  "audited_generated_at_utc": "2026-12-21T23:50:24.795000Z",
+  "latest_age_seconds": 47.8,
+  "audited_age_seconds": 47.8,
   "latest_freshness_at_verification": "CURRENT",
   "checks": {
     "schemas_ok": true,
     "historical_hash_matches": true,
     "historical_timestamp_matches": true,
     "certificate_pass": true,
-    "historical_coverage_ok": true,
-    "latest_coverage_ok": true,
+    "historical_coverage_ok": false,
+    "latest_coverage_ok": false,
     "latest_hash_matches_audited": true,
     "latest_current": true,
     "audited_current": true,
     "audit_timestamp_valid": true
   },
   "hashes": {
-    "latest_sha256": "69d6741f50c1d0191eb06f7ad57c2c7dca8f435fb3d070e8d15656edbb69a698",
-    "audited_sha256": "69d6741f50c1d0191eb06f7ad57c2c7dca8f435fb3d070e8d15656edbb69a698",
-    "certificate_snapshot_sha256": "69d6741f50c1d0191eb06f7ad57c2c7dca8f435fb3d070e8d15656edbb69a698",
-    "certificate_file_sha256": "ba941a0cdebf9711faba529955656cf276bd114bfb5ef473f7d08962a3b851f1"
+    "latest_sha256": "2fec191ceb94aa4524c0fc4091c6ae4d55c03020a75b0c71b3d53ca29f391381",
+    "audited_sha256": "2fec191ceb94aa4524c0fc4091c6ae4d55c03020a75b0c71b3d53ca29f391381",
+    "certificate_snapshot_sha256": "2fec191ceb94aa4524c0fc4091c6ae4d55c03020a75b0c71b3d53ca29f391381",
+    "certificate_file_sha256": "0c4a5e0109b0e375fba101dbb51b67b3914a11570863e0b62da40a05dac99add"
   },
   "note": "Estado observado en verified_at_utc. No constituye certificacion permanente. Para usar datos actuales se requiere una verificacion nueva de hashes, integridad y frescura."
 }
