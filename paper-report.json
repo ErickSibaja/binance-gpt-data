@@ -1,8 +1,8 @@
 {
   "schema": "stc04-paper-suite-v1",
   "status": "ACTIVE",
-  "new_candles_processed": 0,
-  "prospective_candles_total": 51,
+  "new_candles_processed": 1,
+  "prospective_candles_total": 52,
   "equity_marked": 9823.6873,
   "return_pct": -1.7631,
   "max_drawdown_daily_close_pct": 1.9699,
@@ -11,12 +11,12 @@
     "BTCUSDT": 0.0,
     "ETHUSDT": 0.0
   },
-  "last_closed_candle_utc": "2026-12-20T00:00:00+00:00",
-  "record_count": 52,
-  "ledger_tip_sha256": "d2c3e81120f694c3d8a40353432a3edaba61a041a831194d3fcf80c58c7eada6",
+  "last_closed_candle_utc": "2026-12-21T00:00:00+00:00",
+  "record_count": 53,
+  "ledger_tip_sha256": "a925467d41b4cc2111e5130537ea94a6fe9edc304ba3659eed7ae634d26edbdb",
   "benchmark_passive_components_marked": {
-    "BTCUSDT": 1498.453211,
-    "ETHUSDT": 1713.69729
+    "BTCUSDT": 1453.429894,
+    "ETHUSDT": 1653.534796
   },
   "limitations": [
     "Fills at next candle open are registered only after that daily candle closes; not real-time executable fills.",
